@@ -19,6 +19,7 @@ redirect_from:
 
 <div class="profile-intro" markdown="1">
 
+<<<<<<< HEAD
 Thanks for stopping by! I am a third-year undergraduate student at the Chinese University of Hong Kong, Shenzhen, majoring in Data Science and minoring in Mathematics. My research interests focus on reinforcement learning and control theory, particularly their intersections with agentic AI. As I continue my studies, I hope to further explore broader mathematical methods and their applications across different fields.
 
 Currently, I am very fortunate to be co-advised by Professor [Tongxin Li](https://tongxin.me/) at the School of Data Science (SDS), The Chinese University of Hong Kong, Shenzhen <img src="{{ '/images/sds-icon.png' | relative_url }}" alt="CUHK-Shenzhen School of Data Science logo" class="inline-affiliation-icon inline-affiliation-icon--sds"> and Adam Wierman at Caltech CMS. I am also fortunate to collabrate with Jonathan Richens, an expert on causality and alignment at Google Deepmind, where we are collaborating on theoretical research. I am deeply grateful to all my advisors and collaborators for their guidance and support.
@@ -38,6 +39,7 @@ Currently, I am very fortunate to be co-advised by Professor [Tongxin Li](https:
 
 <span class='anchor' id='honors'></span>
 # 🎖 Honors and Awards
+- *2026.08* The 31st Undergraduate Research Award.
 - *2026.04* The 30th Undergraduate Research Award.
 - *2025.12* 2024-2025 Academic Performance Award (Award for top 1-5% students in school).
 
