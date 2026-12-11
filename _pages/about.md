@@ -33,8 +33,8 @@ Currently, I am very fortunate to be co-advised by Professor [Tongxin Li](https:
 # 📝 Selected Works
 
 - [World Models in Pieces: Structural Certification for General Agents](https://arxiv.org/abs/2606.24842). **Yikai Lu**, Yifei Wu, Xinyu Lu, Tongxin Li. **ICML 2026**
-- [General Agents Must Learn Online] **Yikai Lu**, Tongxin Li, Jonathan Richens. **Under Review of ICLR 2027**
-- [Linear Optimality in the Witsenhausen's Counterexample](https://arxiv.org/abs/2610.25853) **Yikai Lu**, Tongxin Li. **Under Review of SIAM Journal on Control and Optimization**
+- [General Agents Must Learn Online]. **Yikai Lu**, Tongxin Li, Jonathan Richens. **Under Review of ICLR 2027**
+- [Linear Optimality in the Witsenhausen's Counterexample](https://arxiv.org/abs/2610.25853). **Yikai Lu**, Tongxin Li. **Under Review of SIAM Journal on Control and Optimization**
 
 <span class='anchor' id='honors'></span>
 # 🎖 Honors and Awards
